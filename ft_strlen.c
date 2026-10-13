@@ -6,18 +6,20 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:22:32 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/12 16:32:23 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/13 16:50:37 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_strlen(char *str)
+size_t	ft_strlen(char *str)
 {
-    int len;
-    len = 1;
-    while (*str)
-    {
-        
-    }
+	int	len;
+
+	len = 1;
+	while (*str)
+	{
+		len++;
+	}
+	return (len);
 }

@@ -6,14 +6,15 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:01:43 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/12 16:22:03 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/13 16:50:37 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isascii(int c)
+int	ft_isascii(int c)
 {
-    if (c <= 127) return (1);
-    return (0);
+	if (c <= 127)
+		return (1);
+	return (0);
 }

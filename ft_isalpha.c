@@ -6,15 +6,17 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 09:23:18 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/12 16:22:01 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/13 16:50:37 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isalpha(int  c)
+int	ft_isalpha(int c)
 {
-    if(c >= 65 && c <= 90) return (1);
-    else if(c >= 97 && c <= 122) return (1);
-    return (0);
+	if (c >= 65 && c <= 90)
+		return (1);
+	else if (c >= 97 && c <= 122)
+		return (1);
+	return (0);
 }
