@@ -6,18 +6,16 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 17:46:32 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/13 19:47:55 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/14 12:37:48 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memset(void *ptr, int value, size_t num)
+void	*ft_memset(void *s, int c, size_t n)
 {
-	unsigned char	*s;
-
-	*s = (unsigned char *)ptr;
-	while (num--)
-		*s++ = (unsigned char)value;
-	return (ptr);
+	unsigned char	*ptr = (unsigned char *)s;
+	while (n--)
+		*ptr++ = (unsigned char)c;
+	return (s);
 }
