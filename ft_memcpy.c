@@ -6,13 +6,19 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:32:06 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/14 12:33:03 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/15 19:48:29 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void *memcpy(void *dest, const void *src, size_t n)
+void *ft_memcpy(void *dest, const void *src, size_t n)
 {
-    
+	unsigned char	*d = (unsigned char *)dest;
+    const unsigned char *s = (const unsigned char *)src;   
+    while (n--)
+    {
+        *d++ = *s++;
+    }
+    return (dest);
 }
