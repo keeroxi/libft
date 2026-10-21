@@ -6,13 +6,13 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:13:13 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/13 16:50:37 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/19 20:02:55 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	isprint(int c)
+int	ft_isprint(int c)
 {
 	if (c >= 32 && c <= 126)
 		return (1);
