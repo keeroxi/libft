@@ -6,7 +6,7 @@
 /*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 10:29:28 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/24 18:44:50 by aasita           ###   ########.fr       */
+/*   Updated: 2026/10/27 19:32:45 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,4 +36,6 @@ char *ft_strnstr(const char *big, const char *little, size_t len);
 char *ft_strnstr2(const char *big, const char *little, size_t len);
 void *ft_memchr(const void *s, int c, size_t n);
 int ft_memcmp(const void *s1, const void *s2, size_t n);
+int ft_atoi(const char *nptr);
+
 #endif
