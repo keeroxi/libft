@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 22:25:02 by aasita            #+#    #+#             */
-/*   Updated: 2026/10/21 00:57:55 by aasita           ###   ########.fr       */
+/*   Updated: 2026/11/05 09:00:36 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,13 +33,13 @@ size_t ft_strlcat(char *dst, const char *src, size_t size)
 	return (dst_l + src_l);
 }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int main()
-{
-    char str[] = "hello";
-    char dest[10] = "ab";
-    printf("%ld\n", ft_strlcat(dest, str, 5));
-    printf("%s\n", dest);
+// int main()
+// {
+//     char str[] = "hello";
+//     char dest[10] = "ab";
+//     printf("%ld\n", ft_strlcat(dest, str, 5));
+//     printf("%s\n", dest);
 
-}
+// }
