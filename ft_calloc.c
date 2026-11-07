@@ -18,7 +18,7 @@ void *ft_calloc(size_t n, size_t size)
     size_t  count;
 
     count = n * size;
-    if (size == 0 || (n == count / size))
+    if (size == 0 || (n != count / size))
         return (NULL);
     s = malloc(count);
     if (s == NULL)
