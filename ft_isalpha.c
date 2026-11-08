@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 09:23:18 by aasita            #+#    #+#             */
 /*   Updated: 2026/10/17 18:12:49 by aasita           ###   ########.fr       */

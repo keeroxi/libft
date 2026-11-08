@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 15:45:54 by aasita            #+#    #+#             */
 /*   Updated: 2026/10/19 20:26:29 by aasita           ###   ########.fr       */

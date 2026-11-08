@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 14:30:55 by aasita            #+#    #+#             */
 /*   Updated: 2026/10/24 18:28:06 by aasita           ###   ########.fr       */

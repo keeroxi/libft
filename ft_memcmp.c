@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 18:43:47 by aasita            #+#    #+#             */
 /*   Updated: 2026/10/24 20:21:59 by aasita           ###   ########.fr       */

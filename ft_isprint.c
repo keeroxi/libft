@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aasita <marvin@42.fr>                      +#+  +:+       +#+        */
+/*   By: aasita <aasita@student.1337.ma>                      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:13:13 by aasita            #+#    #+#             */
 /*   Updated: 2026/10/19 20:02:55 by aasita           ###   ########.fr       */

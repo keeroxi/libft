@@ -6,7 +6,7 @@
 /*   By: aasita <aasita@student.1337.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 09:24:33 by aasita            #+#    #+#             */
-/*   Updated: 2026/11/06 18:21:10 by aasita           ###   ########.fr       */
+/*   Updated: 2026/11/08 08:02:48 by aasita           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,16 +15,16 @@
 char *ft_substr(char const *s, unsigned int start, size_t len)
 {
     size_t s_len;
-    char    *str;
+    char    *substr;
 
     s_len = ft_strlen(s);
     if (start >= s_len)
-    {
-        str = malloc(1);
-        *str == '\0'
-        return (str)
-    }
-    else if (s_len - start > 0)
-        s_len = len - start;
-    
+        return (ft_strdup(""));
+    if (len > s_len - start)
+        len = s_len - start;
+    substr = malloc(sizeof(char) * (len + 1));
+    if (!substr)
+        return (NULL);
+    ft_strlcpy(substr, s + start, len + 1);
+    return (substr);
 }
